@@ -32,3 +32,12 @@ montre les applications fournies avec).
 
 [github.com/luginf/wmdcalc https://github.com/luginf/wmdcalc] -
 [github.com/luginf/wmdockapps https://github.com/luginf/wmdockapps]
+
+
+= uxnbox =
+
+Un environnement de travail autour de [Varvara/Uxn https://wiki.xxiivv.com/site/uxntal.html] (Hundredrabbits) : un tracker à quatre voix compatible avec ChooChooTracker (Uxntal), des morpions 3x3 et 5x5 avec IA, un casse-briques, et **uxn-retro**, un émulateur Uxn/Varvara pour Atari ST et Amiga (noyau C commun, disquettes ``.st`` et ``.adf`` bootables) en cours de portage sur PC DOS.
+
+[images/uxnbox.png]
+
+[github.com/luginf/uxnbox https://github.com/luginf/uxnbox]

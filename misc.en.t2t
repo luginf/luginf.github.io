@@ -30,3 +30,12 @@ for writing themed dock apps (the picture shows the apps shipped with it).
 
 [github.com/luginf/wmdcalc https://github.com/luginf/wmdcalc] -
 [github.com/luginf/wmdockapps https://github.com/luginf/wmdockapps]
+
+
+= uxnbox =
+
+A workbench around [Varvara/Uxn https://wiki.xxiivv.com/site/uxntal.html] (Hundredrabbits): a four-voice tracker compatible with ChooChooTracker (Uxntal), 3x3 and 5x5 tic-tac-toe with AI, a breakout, and **uxn-retro**, a Uxn/Varvara emulator for Atari ST and Amiga (shared C core, bootable ``.st`` and ``.adf`` floppy images), with a PC DOS port under way.
+
+[images/uxnbox.png]
+
+[github.com/luginf/uxnbox https://github.com/luginf/uxnbox]
